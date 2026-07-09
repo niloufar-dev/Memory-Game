@@ -7,6 +7,59 @@
     <link rel="stylesheet" href="./output.css">
     <link rel="stylesheet" href="./input.css">
 </head>
-<body>
+<body class="max-h-screen bg-[radial-gradient(1200px_600px_at_20%_0%,#11152a_0%,transparent_60%),linear-gradient(180deg,#0c0534,#181c49)] flex flex-wrap justify-center before:animate-pulse p-2.5 relative select-none">
+<figure class="w-full flex justify-center h-37.5 sm:h-24 md:h-37.5  ">
+    <img src="./image/77c046869975b505fab1afe1d07e78e4-removebg-preview (1).png" alt="" class="w-[60%]  sm:w-[30%] lg:w-[24%] object-cover">
+</figure>
+<div class="w-full mb-5 flex justify-center items-center sm:w-[40%]  sm:items-start md:w-full">
+<div class="border-2 border-[#0aa9da] w-full flex justify-between px-5 py-3 rounded-2xl md:w-9/12 lg:w-6/12 items-center sm:flex-col sm:gap-6 sm:me-4 md:me-0 md:flex-row">
+    <p class=" py-2 text-[#ffff] font-medium md:text-2xl">moves: <span class="text-[#a90aa9] font-bold text-2xl move"></span></p>
+    <p class="py-2 text-[#ffff] font-medium md:text-2xl">matche: <span class="text-[#a90aa9] font-bold text-2xl match"></span></p>
+    <button type="button" class="bg-[#ffffffac] py-2 px-3 rounded-3xl border-4 border-[#a90aa9] font-medium grad text-white reset cursor-pointer">Reset</button>
+</div>
+</div>
+
+    <div class=" grid grid-cols-4 grid-rows-4 w-87.5 h-87.5 sm:w-[40%] sm:h-56 gap-2 card lg:w-[420px] lg:h-[400px] mb-14 md:w-88.5 md:h-87.5 md:mt-8 " >
+    
+    </div>
+
+    
+        <div class="absolute flex justify-center items-center backdrop-blur-xl w-full h-full z-99 scale-0 lost duration-500">
+            <div class="w-80 h-44 md:w-100 md:h-70 absolute over rounded-3xl bg-[#db0a0ae5] overflow-visible  transition-transform duration-500 over">
+            <div class="h-[135px]  flex justify-center overflow-visible relative md:h-[230px]"><img src="./image/over.png" alt="" class="w-[240px] overflow-visible object-contain absolute bottom-0 flex items-end md:w-[380px]"></div>
+            <div class="flex justify-center items-end ">
+                <img src="./image/play-again-removebg-preview.png" alt="" class="w-[200px] md:w-[250px] object-contain again duration-500 ">
+            </div>
+
+        </div>
+        </div>
+        <div class="absolute flex justify-center items-center backdrop-blur-xl w-full h-full z-99 scale-0 win duration-500">
+                <div class="absolute w-80 h-44 md:w-100 md:h-70 over rounded-3xl bg-[#065d02fb] overflow-visible border-8 border-[#5df307] transition-transform duration-500 ">
+            <div class="h-[135px]  flex justify-center overflow-visible relative md:h-[230px]"><img src="./image/images-removebg-preview.png" alt="" class="w-[240px] overflow-visible object-contain absolute bottom-0 flex items-end md:w-[380px]"></div>
+            <div class="flex justify-center items-end ">
+                <img src="./image/play-again-removebg-preview.png" alt="" class="w-[200px] md:w-[250px] object-contain winagain duration-500 again">
+            </div>
+
+        
+        </div>
+        </div>
+            <div class="w-full absolute top-0 p-3">
+            <audio src="./audio/Kodak-Bikalam-08.mp3" controls loop  class="opacity-0 invisible absolute music">
+            <audio src="./audio/Amazing Reward - Sound.mp3"controls class=" opacity-0 invisible matchsound"></audio>
+            <audio src="./audio/win correct.mp3"controls class=" opacity-0 invisible winsound"></audio>
+            <audio src="./audio/Sad Trombone Wah Wah Wah Fail Sound Effect.mp3"controls class=" opacity-0 invisible loosesound"></audio>
+            </audio>
+            <figure class="bg-white w-12 h-12 rounded-full flex justify-center items-center relative *:absolute sound">
+                 <img src="./image/erasebg-transformed (1).png" alt="" class="w-full sound">
+                
+            </figure>
+            </div>
+
+    
+
+
+    <script src="./app.js"></script>
 </body>
+
+
 </html>
